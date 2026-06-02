@@ -1,1 +1,2 @@
 versión 1 de f2
+nueva línea de f2 en rama1
