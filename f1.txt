@@ -1,1 +1,2 @@
 versión 1 de f1
+línea 2 de f1
